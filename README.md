@@ -1,6 +1,6 @@
 # Vini · UX/UI designer portfolio
 
-Portfolio site of **Vinicia DSouza**, UX/UI designer and user researcher based in the UK.
+Portfolio site of **Vinicia DSouza**, UX/UI designer based in the UK.
 
 A static website: plain HTML, CSS and a little JavaScript. No build step, no frameworks, no dependencies to install.
 
@@ -61,9 +61,6 @@ then visit http://localhost:8000.
 - To swap the CV, replace `assets/docs/Vinicia_Dsouza_CV.pdf` with a file of the same name.
 - The contact note has no server. "Send it" opens the visitor's email app with their message filled in. To receive messages without email, connect a form service such as Formspree.
 
-## Not yet included
-
-- ALEKS Adventures case study (its card links back to the work section until the page exists).
 
 ## Credits and rights
 
